@@ -1,5 +1,11 @@
 # @osrs-wiki/cache-mediawiki
 
+## 1.18.0
+
+### Minor Changes
+
+- 384ef3d: Add exhaustive typed DBTable catalog exports, semantic cache identification, and GameVal-aware DBTable schema differences.
+
 ## 1.17.1
 
 ### Patch Changes
